@@ -1,3 +1,21 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Haris%20Shahnawaz&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=MERN%20Stack%20Developer&descAlignY=60&descSize=20" alt="Haris Shahnawaz header" width="100%" />
+
+<a href="https://github.com/HarisShahnawaz">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;BSIT+Graduate+%7C+Lahore%2C+Pakistan;Open+to+Full-Time+and+Remote+Roles;Building+real-world+full-stack+apps" alt="Typing animation" />
+</a>
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haris-shahnawaz-670aa8291/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harisshahnawaz97@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-website-eight-ashy.vercel.app)
+
+</div>
+
+---
+
 # Hi, I'm Haris Shahnawaz 👋
 
 **MERN Stack Developer · BSIT Graduate · Based in Lahore, Pakistan 🇵🇰**
@@ -6,24 +24,88 @@ I'm passionate about building clean, user-centric web applications with modern t
 
 **🟢 Open to full-time opportunities: on-site in Lahore or remote.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haris-shahnawaz-670aa8291/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-website-eight-ashy.vercel.app)
-
 ---
 
 ## 🚀 Featured Projects
 
-| 🛍️ HmaStore - E-Commerce Platform<br>A fully featured full-stack e-commerce platform with product listings, shopping cart, user authentication, order management, and an admin dashboard.<br>**Tech:** React · Vite · Tailwind CSS · Node.js · Express · MongoDB · JWT<br>[🔗 Live Demo](https://hma-store-e-commerce-website.vercel.app/) \| [📂 Repo](https://github.com/HarisShahnawaz/HMA-STORE-E-COMMERCE-WEBSITE) | 🏪 TeyZix Marketplace<br>Full-stack multi-vendor marketplace with vendor dashboards, customer-seller chat, and a built-in AI assistant guide.<br>**Tech:** React · Tailwind CSS · Node.js · Express · MongoDB<br>[🔗 Live Demo](https://teyzix-marketplace-theta.vercel.app/) \| [📂 Repo](https://github.com/HarisShahnawaz/teyzix-Marketplace) |
-|---|---|
-| 📝 Appwrite Blog App<br>A full-stack blog application with React on the frontend and Appwrite handling authentication, database, and file storage.<br>**Tech:** React · Appwrite<br>[📂 Repo](https://github.com/HarisShahnawaz/AppwriteBlogApp) | 🤖 HarixAi - Gemini Clone<br>A Gemini-style AI chat app with real AI responses, prompt suggestions and chat history.<br>**Tech:** React · Vite · Groq SDK · LLaMA 3.3 70B<br>[🔗 Live Demo](https://gemini-clone-app-seven.vercel.app/) \| [📂 Repo](https://github.com/HarisShahnawaz/Gemini-Clone-App) |
-| 🌐 Portfolio Website<br>My personal portfolio showcasing my projects, skills and experience as a MERN Stack Developer.<br>**Tech:** React · Tailwind CSS v4 · Framer Motion · Vite · Vercel<br>[🔗 Live Demo](https://my-portfolio-website-eight-ashy.vercel.app) \| [📂 Repo](https://github.com/HarisShahnawaz/My-Portfolio-Website) | ✈️ Travel Website<br>A responsive travel destination app with a modern UI, built with React.<br>**Tech:** React · CSS3 · Vite · Cloudflare Pages<br>[🔗 Live Demo](https://travel-website-byharry.harisshahnawaz97.workers.dev/) \| [📂 Repo](https://github.com/HarisShahnawaz/TravelWebsite) |
-| 🏋️ FitClub - Gym Website<br>A responsive fitness & gym website with smooth animations and a modern energetic UI.<br>**Tech:** React · CSS3 · Vite · Cloudflare Pages<br>[🔗 Live Demo](https://fitclubwebsitebyhariscoding.pages.dev/) \| [📂 Repo](https://github.com/HarisShahnawaz/FitClub-reactApp) | 🛒 E-Commerce Storefront<br>A fully responsive e-commerce storefront with 7 pages: products, cart, account & more.<br>**Tech:** HTML · CSS · JavaScript · GitHub Pages<br>[🔗 Live Demo](https://harisshahnawaz.github.io/e-commerce-website-frontend/) \| [📂 Repo](https://github.com/HarisShahnawaz/e-commerce-website-frontend) |
-| 🎓 University Website<br>A clean and responsive university website frontend with smooth navigation.<br>**Tech:** HTML · CSS · JavaScript · GitHub Pages<br>[🔗 Live Demo](https://harisshahnawaz.github.io/university-website-frontend/) \| [📂 Repo](https://github.com/HarisShahnawaz/university-website-frontend) | |
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🛍️ HmaStore</h3>
+      <sub>A fully featured full-stack e-commerce platform with product listings, shopping cart, user authentication, order management, and an admin dashboard.</sub><br>
+      <sub><b>Tech:</b> React · Vite · Tailwind CSS · Node.js · Express · MongoDB · JWT</sub><br><br>
+      <a href="https://hma-store-e-commerce-website.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/HMA-STORE-E-COMMERCE-WEBSITE">📂 Repo</a>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🏪 TeyZix Marketplace</h3>
+      <sub>Full-stack multi-vendor marketplace with vendor dashboards, customer-seller chat, and a built-in AI assistant guide.</sub><br>
+      <sub><b>Tech:</b> React · Tailwind CSS · Node.js · Express · MongoDB</sub><br><br>
+      <a href="https://teyzix-marketplace-theta.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/teyzix-Marketplace">📂 Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>📝 Appwrite Blog App</h3>
+      <sub>A full-stack blog application with React on the frontend and Appwrite handling authentication, database, and file storage.</sub><br>
+      <sub><b>Tech:</b> React · Appwrite</sub><br><br>
+      <a href="https://github.com/HarisShahnawaz/AppwriteBlogApp">📂 Repo</a>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🤖 HarixAi - Gemini Clone</h3>
+      <sub>A Gemini-style AI chat app with real AI responses, prompt suggestions and chat history.</sub><br>
+      <sub><b>Tech:</b> React · Vite · Groq SDK · LLaMA 3.3 70B</sub><br><br>
+      <a href="https://gemini-clone-app-seven.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/Gemini-Clone-App">📂 Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🌐 Portfolio Website</h3>
+      <sub>My personal portfolio showcasing my projects, skills and experience as a MERN Stack Developer.</sub><br>
+      <sub><b>Tech:</b> React · Tailwind CSS v4 · Framer Motion · Vite · Vercel</sub><br><br>
+      <a href="https://my-portfolio-website-eight-ashy.vercel.app">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/My-Portfolio-Website">📂 Repo</a>
+    </td>
+    <td valign="top" width="50%">
+      <h3>✈️ Travel Website</h3>
+      <sub>A responsive travel destination app with a modern UI, built with React.</sub><br>
+      <sub><b>Tech:</b> React · CSS3 · Vite · Cloudflare Pages</sub><br><br>
+      <a href="https://travel-website-byharry.harisshahnawaz97.workers.dev/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/TravelWebsite">📂 Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🏋️ FitClub - Gym Website</h3>
+      <sub>A responsive fitness and gym website with smooth animations and a modern energetic UI.</sub><br>
+      <sub><b>Tech:</b> React · CSS3 · Vite · Cloudflare Pages</sub><br><br>
+      <a href="https://fitclubwebsitebyhariscoding.pages.dev/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/FitClub-reactApp">📂 Repo</a>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🛒 E-Commerce Storefront</h3>
+      <sub>A fully responsive e-commerce storefront with 7 pages: products, cart, account and more.</sub><br>
+      <sub><b>Tech:</b> HTML · CSS · JavaScript · GitHub Pages</sub><br><br>
+      <a href="https://harisshahnawaz.github.io/e-commerce-website-frontend/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/e-commerce-website-frontend">📂 Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>🎓 University Website</h3>
+      <sub>A clean and responsive university website frontend with smooth navigation.</sub><br>
+      <sub><b>Tech:</b> HTML · CSS · JavaScript · GitHub Pages</sub><br><br>
+      <a href="https://harisshahnawaz.github.io/university-website-frontend/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/university-website-frontend">📂 Repo</a>
+    </td>
+    <td valign="top" width="50%">
+      <h3>🚧 More Coming Soon</h3>
+      <sub>New real-world MERN projects that solve practical business problems are in progress.</sub><br>
+      <sub><b>Tech:</b> MongoDB · Express · React · Node.js</sub><br><br>
+      <a href="https://github.com/HarisShahnawaz?tab=repositories">📂 All Repositories</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Tech Stack
+
+<div align="center">
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -42,6 +124,8 @@ I'm passionate about building clean, user-centric web applications with modern t
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
+</div>
+
 ---
 
 ## ⚛️ My MERN Journey
@@ -54,6 +138,12 @@ I started with frontend development and grew into a **MERN Stack Developer**, bu
 
 I'm a BSIT graduate and MERN Stack Developer actively looking for **full-time Full-Stack / MERN roles** at software houses and product companies in **Lahore** or **remote**. I bring hands-on experience with the MERN stack, real deployed projects, and a strong drive to keep learning. If you like my work, let's connect!
 
-[![Hire Me](https://img.shields.io/badge/Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
+<div align="center">
+
+[![Hire Me](https://img.shields.io/badge/Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harisshahnawaz97@gmail.com)
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/haris-shahnawaz-670aa8291/)
 [![View Portfolio](https://img.shields.io/badge/View-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-website-eight-ashy.vercel.app)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" width="100%" />
+
+</div>
