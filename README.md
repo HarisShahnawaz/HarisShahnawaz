@@ -16,7 +16,7 @@
 
 ---
 
-# Hi, I'm Haris Shahnawaz 👋
+#  I'm Haris Shahnawaz 👋
 
 **MERN Stack Developer · BSIT Graduate · Based in Lahore, Pakistan 🇵🇰**
 
@@ -59,12 +59,6 @@ I'm passionate about building clean, user-centric web applications with modern t
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3>📝 Appwrite Blog App</h3>
-      A full-stack blog application with React on the frontend and Appwrite handling authentication, database, and file storage.<br>
-      <b>Tech:</b> React · Appwrite<br>
-      <a href="https://github.com/HarisShahnawaz/AppwriteBlogApp">📂 Repo</a>
-    </td>
-    <td valign="top" width="50%">
       <h3>🤖 HarixAi - Gemini Clone</h3>
       A fully responsive AI chat interface with real AI responses, prompt suggestions and chat history, built with modern React practices.<br>
       <b>Tech:</b> React · Vite · Groq SDK · LLaMA 3.3 70B<br>
@@ -79,39 +73,9 @@ I'm passionate about building clean, user-centric web applications with modern t
       <a href="https://my-portfolio-website-eight-ashy.vercel.app">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/My-Portfolio-Website">📂 Repo</a>
     </td>
     <td valign="top" width="50%">
-      <h3>✈️ Travel Website</h3>
-      A responsive travel destination app with a modern UI, built with React.<br>
-      <b>Tech:</b> React · CSS3 · Vite · Cloudflare Pages<br>
-      <a href="https://travel-website-byharry.harisshahnawaz97.workers.dev/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/TravelWebsite">📂 Repo</a>
-    </td>
+      
   </tr>
   <tr>
-    <td valign="top" width="50%">
-      <h3>🏋️ FitClub - Gym Website</h3>
-      A responsive fitness and gym website with smooth animations and a modern energetic UI.<br>
-      <b>Tech:</b> React · CSS3 · Vite · Cloudflare Pages<br>
-      <a href="https://fitclubwebsitebyhariscoding.pages.dev/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/FitClub-reactApp">📂 Repo</a>
-    </td>
-    <td valign="top" width="50%">
-      <h3>🛒 E-Commerce Storefront</h3>
-      A fully responsive e-commerce storefront with 7 pages: products, cart, account and more.<br>
-      <b>Tech:</b> HTML · CSS · JavaScript · GitHub Pages<br>
-      <a href="https://harisshahnawaz.github.io/e-commerce-website-frontend/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/e-commerce-website-frontend">📂 Repo</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>🎓 University Website</h3>
-      A clean and responsive university website frontend with smooth navigation.<br>
-      <b>Tech:</b> HTML · CSS · JavaScript · GitHub Pages<br>
-      <a href="https://harisshahnawaz.github.io/university-website-frontend/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/university-website-frontend">📂 Repo</a>
-    </td>
-    <td valign="top" width="50%">
-      <h3>🚧 More Coming Soon</h3>
-      New real-world MERN projects that solve practical business problems are in progress.<br>
-      <b>Tech:</b> MongoDB · Express · React · Node.js<br>
-      <a href="https://github.com/HarisShahnawaz?tab=repositories">📂 All Repositories</a>
-    </td>
   </tr>
 </table>
 
