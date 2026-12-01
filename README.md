@@ -16,13 +16,13 @@
 
 ---
 
-# Hi, I'm Haris Shahnawaz 👋
+#                                         I'm Haris Shahnawaz 👋
 
 **MERN Stack Developer · BSIT Graduate · Based in Lahore, Pakistan 🇵🇰**
 
 I'm passionate about building clean, user-centric web applications with modern technologies. With 2 years of hands-on experience, I specialize in the **MERN Stack**: component-based UIs with React, state management with Redux Toolkit, REST APIs with Node.js & Express, and MongoDB databases.
 
-**🟢 Open to full-time opportunities: on-site in Lahore or remote.**
+**🟢 Open to full-time opportunities**
 
 ---
 
@@ -31,91 +31,50 @@ I'm passionate about building clean, user-centric web applications with modern t
 <table>
   <tr>
     <td valign="top" width="50%">
-      <h3>🛍️ HmaStore - E-Commerce Platform</h3>
-      A fully featured full-stack e-commerce platform with product listings, shopping cart, user authentication, order management, and an admin dashboard.<br>
-      <b>Tech:</b> React · Vite · Tailwind CSS · Node.js · Express · MongoDB · JWT<br>
+      <h3>🛍️ HmaStore</h3>
+      A modern full-stack e-commerce platform with product listings, shopping cart, user authentication, order management, and an admin dashboard.<br><br>
+      <b>Tech:</b> React · Vite · Tailwind CSS · Node.js · Express · MongoDB · JWT<br><br>
       <a href="https://hma-store-e-commerce-website.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/HMA-STORE-E-COMMERCE-WEBSITE">📂 Repo</a>
     </td>
     <td valign="top" width="50%">
       <h3>🏪 TeyZix Marketplace</h3>
-      A full-stack, production-ready freelance services marketplace with vendor dashboards, customer-seller chat, and a built-in AI assistant guide.<br>
-      <b>Tech:</b> React · Tailwind CSS · Node.js · Express · MongoDB<br>
+      A full-stack, production-ready freelance services marketplace with vendor dashboards, customer-seller chat, and a built-in AI assistant guide.<br><br>
+      <b>Tech:</b> React · Tailwind CSS · Node.js · Express · MongoDB<br><br>
       <a href="https://teyzix-marketplace-theta.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/teyzix-Marketplace">📂 Repo</a>
     </td>
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h3>🏘️ Smart Community Service MarketPlace</h3>
-      A full-stack community marketplace where neighbors can buy and sell products, hire skilled professionals, and chat in real time, all within a trusted, review-driven community platform.<br>
-      <b>Tech:</b> JavaScript · Full-Stack Web App<br>
-      <a href="https://github.com/HarisShahnawaz/Smart-Community-Service-MarketPlace">📂 Repo</a>
+      <h3>🏘️ Smart Community Service Marketplace</h3>
+      A full-stack community marketplace where neighbors can buy and sell products, hire skilled professionals, and chat in real time, all within a trusted, review-driven platform.<br><br>
+      <b>Tech:</b> Full-Stack JavaScript<br><br>
+      <a href="https://smart-community-service-market-plac.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/Smart-Community-Service-MarketPlace">📂 Repo</a>
     </td>
     <td valign="top" width="50%">
       <h3>📋 Vendor Management System</h3>
-      A full-stack web application for managing vendors, creating quotation requests, and comparing vendor proposals through a centralized platform.<br>
-      <b>Tech:</b> JavaScript · Full-Stack Web App<br>
-      <a href="https://github.com/HarisShahnawaz/Vendor-Management-System">📂 Repo</a>
+      A full-stack web application for managing vendors, creating quotation requests, and comparing vendor proposals through a centralized platform.<br><br>
+      <b>Tech:</b> Full-Stack JavaScript<br><br>
+      <a href="https://vendor-management-system-six-pink.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/Vendor-Management-System">📂 Repo</a>
     </td>
   </tr>
   <tr>
-    <td valign="top" width="50%">
-      <h3>📝 Appwrite Blog App</h3>
-      A full-stack blog application with React on the frontend and Appwrite handling authentication, database, and file storage.<br>
-      <b>Tech:</b> React · Appwrite<br>
-      <a href="https://github.com/HarisShahnawaz/AppwriteBlogApp">📂 Repo</a>
-    </td>
     <td valign="top" width="50%">
       <h3>🤖 HarixAi - Gemini Clone</h3>
-      A fully responsive AI chat interface with real AI responses, prompt suggestions and chat history, built with modern React practices.<br>
-      <b>Tech:</b> React · Vite · Groq SDK · LLaMA 3.3 70B<br>
+      A fully responsive Gemini-style AI chat app with real AI responses, prompt suggestions and chat history.<br><br>
+      <b>Tech:</b> React · Vite · Groq SDK · LLaMA 3.3 70B<br><br>
       <a href="https://gemini-clone-app-seven.vercel.app/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/Gemini-Clone-App">📂 Repo</a>
     </td>
-  </tr>
-  <tr>
     <td valign="top" width="50%">
       <h3>🌐 Portfolio Website</h3>
-      My personal portfolio showcasing my projects, skills and journey as a MERN Stack Developer.<br>
-      <b>Tech:</b> React · Tailwind CSS v4 · Framer Motion · Vite · Vercel<br>
+      My personal portfolio built with React and Tailwind CSS, showcasing my projects, skills and journey as a MERN Stack Developer.<br><br>
+      <b>Tech:</b> React · Tailwind CSS v4 · Framer Motion · Vite · Vercel<br><br>
       <a href="https://my-portfolio-website-eight-ashy.vercel.app">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/My-Portfolio-Website">📂 Repo</a>
-    </td>
-    <td valign="top" width="50%">
-      <h3>✈️ Travel Website</h3>
-      A responsive travel destination app with a modern UI, built with React.<br>
-      <b>Tech:</b> React · CSS3 · Vite · Cloudflare Pages<br>
-      <a href="https://travel-website-byharry.harisshahnawaz97.workers.dev/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/TravelWebsite">📂 Repo</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>🏋️ FitClub - Gym Website</h3>
-      A responsive fitness and gym website with smooth animations and a modern energetic UI.<br>
-      <b>Tech:</b> React · CSS3 · Vite · Cloudflare Pages<br>
-      <a href="https://fitclubwebsitebyhariscoding.pages.dev/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/FitClub-reactApp">📂 Repo</a>
-    </td>
-    <td valign="top" width="50%">
-      <h3>🛒 E-Commerce Storefront</h3>
-      A fully responsive e-commerce storefront with 7 pages: products, cart, account and more.<br>
-      <b>Tech:</b> HTML · CSS · JavaScript · GitHub Pages<br>
-      <a href="https://harisshahnawaz.github.io/e-commerce-website-frontend/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/e-commerce-website-frontend">📂 Repo</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h3>🎓 University Website</h3>
-      A clean and responsive university website frontend with smooth navigation.<br>
-      <b>Tech:</b> HTML · CSS · JavaScript · GitHub Pages<br>
-      <a href="https://harisshahnawaz.github.io/university-website-frontend/">🔗 Live Demo</a> | <a href="https://github.com/HarisShahnawaz/university-website-frontend">📂 Repo</a>
-    </td>
-    <td valign="top" width="50%">
-      <h3>🚧 More Coming Soon</h3>
-      New real-world MERN projects that solve practical business problems are in progress.<br>
-      <b>Tech:</b> MongoDB · Express · React · Node.js<br>
-      <a href="https://github.com/HarisShahnawaz?tab=repositories">📂 All Repositories</a>
     </td>
   </tr>
 </table>
 
 ---
+
 
 ## 🛠️ Tech Stack
 
@@ -144,13 +103,13 @@ I'm passionate about building clean, user-centric web applications with modern t
 
 ## ⚛️ My MERN Journey
 
-I started with frontend development and grew into a **MERN Stack Developer**, building full-stack applications from the ground up. On the frontend, I work with **React**, manage state with **Redux Toolkit** and handle routing with **React Router DOM**. On the backend, I build **REST APIs** with **Node.js & Express**, design schemas with **Mongoose**, and secure routes using **JWT authentication**. My latest projects, **HmaStore**, **TeyZix Marketplace**, **Smart Community Service MarketPlace** and **Vendor Management System**, bring all of these skills together. Every project on my profile is a step forward in that journey.
+I started with frontend development and grew into a **MERN Stack Developer**, building full-stack applications from the ground up. On the frontend, I work with **React**, manage state with **Redux Toolkit** and handle routing with **React Router DOM**. On the backend, I build **REST APIs** with **Node.js & Express**, design schemas with **Mongoose**, and secure routes using **JWT authentication**. My latest projects, **HmaStore**, **TeyZix Marketplace**, **Smart Community Service Marketplace** and **Vendor Management System**, bring all of these skills together. Every project on my profile is a step forward in that journey.
 
 ---
 
 ## 💼 Open to Full-Time Opportunities
 
-I'm a BSIT graduate and MERN Stack Developer actively looking for **full-time Full-Stack / MERN roles** at software houses and product companies in **Lahore** or **remote**. I bring hands-on experience with the MERN stack, real deployed projects, and a strong drive to keep learning. If you like my work, let's connect!
+I'm a BSIT graduate and MERN Stack Developer actively looking for **full-time Full-Stack / MERN roles** at software houses and product companies in **Lahore** or **remote**. I bring hands-on experience with the MERN stack, real deployed projects, and a strong drive to keep learning. let's connect!
 
 <div align="center">
 
